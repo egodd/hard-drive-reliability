@@ -2,7 +2,7 @@ import zipfile
 import pandas as pd
 
 MODEL = "ST12000NM0008"
-QUARTERS = ["Q2_2026"]
+QUARTERS = ["Q3_2025", "Q4_2025", "Q1_2026", "Q2_2026"]
 COLS = ["date", "serial_number", "model", "failure",
         "smart_5_raw", "smart_9_raw", "smart_187_raw", "smart_188_raw",
         "smart_194_raw", "smart_197_raw", "smart_198_raw"]
