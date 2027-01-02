@@ -1,8 +1,7 @@
 # Hard Drive Failure Prediction
 
-Data center teams can't look into every small error on thousands of drives. This
-notebook builds a model that predicts which drives will fail in the next 30 days,
-so a team can spend 5 checks a day on the riskiest ones.
+Predicts which hard drives are likely to fail in the next 30 days, so a data
+center team can check the riskiest ones first.
 
 ## The problem
 
