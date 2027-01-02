@@ -1,7 +1,8 @@
 # Hard Drive Failure Prediction
 
-Predicts which hard drives are likely to fail in the next 30 days, so a data
-center team can check the riskiest ones first.
+Data center teams can't look into every small error on thousands of drives. This
+notebook builds a model that predicts which drives will fail in the next 30 days,
+so a team can spend 5 checks a day on the riskiest ones.
 
 ## The problem
 
@@ -61,8 +62,9 @@ The full analysis and the reasons behind each choice are in `notebook.ipynb`.
 
 ## Setup
 
+Built with Python 3.14.
 ```bash
-git clone YOUR_REPO_URL
+git clone https://github.com/egodd/hard-drive-reliability
 cd hard-drive-reliability
 python3 -m venv .venv
 source .venv/bin/activate
