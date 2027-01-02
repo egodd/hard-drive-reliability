@@ -57,6 +57,7 @@ The full analysis and the reasons behind each choice are in `notebook.ipynb`.
 | `predict.py` | API that scores one drive |
 | `make_examples.py`, `examples.json` | Two real drives for testing |
 | `test.py` | Sends the examples to the API |
+| `Dockerfile`, `render.yaml` | Container and cloud setup |
 
 ## Setup
 
@@ -108,7 +109,19 @@ Then run `python test.py` in a second terminal.
 
 ## Cloud deployment
 
-Coming next.
+The API runs on Render: https://drive-failure.onrender.com/docs
+
+```bash
+python test.py https://drive-failure.onrender.com
+```
+
+It's on a free plan that sleeps when idle, so the first request can take about a
+minute.
+
+![Test of the deployed API](images/cloud_test.png)
+
+To deploy your own copy, fork this repo, then choose **New > Blueprint** in Render
+and select it. The settings are in `render.yaml`.
 
 ## Limitations
 
